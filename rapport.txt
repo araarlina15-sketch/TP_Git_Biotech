@@ -4,3 +4,8 @@ GitHub est une plateforme en ligne qui permet de stocker et de partager les proj
 Dans ce TP, j'ai appris à créer un dépôt GitHub et à le cloner dans Google Colab.
 J'ai également découvert la gestion des fichiers et l'utilisation des commandes Git.
 Ce TP m'a permis de comprendre l'importance du contrôle de version dans les projets informatiques et biologiques.
+
+
+Description du projet personnel :
+Mon projet consiste à étudier la croissance bactérienne dans différentes conditions de culture.
+L'objectif est de comparer les résultats obtenus et de suivre les modifications du travail avec Git et GitHub.
